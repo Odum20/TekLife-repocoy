@@ -1,4 +1,4 @@
-[![Published with Repocoy](./.repocoy/verified-badge.svg)](https://repo-coy.vercel.app/verify/Odum20/TekLife-repocoy)
+[![Published with Repocoy](./.repocoy/verified-badge.svg)](https://repocoy.com)
 
 <div align="center">
   <img src="public/favitek.png" alt="Teklife Logo" width="96" />

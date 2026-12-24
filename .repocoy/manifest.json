@@ -1,15 +1,11 @@
 {
   "version": "1.0",
   "generator": "repocoy",
-  "originRepoName": "TekLife",
-  "sourceRepoId": "1470874600",
-  "sourceRepoFullName": "Odum20/TekLife",
   "boundaryCounts": {
-    "sourceFilesProtected": 273,
-    "includedFilesCount": 9,
-    "failedFilesCount": 0
+    "includedFilesCount": 8,
+    "sourceFilesProtected": 121
   },
-  "excludedSourceFilesCount": 273,
+  "excludedSourceFilesCount": 121,
   "publicRepoName": "TekLife-repocoy",
   "publicRepoFullName": "Odum20/TekLife-repocoy",
   "publishedAt": "2026-12-08",
@@ -19,14 +15,13 @@
   "license": "All-Rights-Reserved",
   "primaryLanguage": "TypeScript",
   "includedFiles": [
-    "README.md",
     "LICENSE",
+    "README.md",
     "favitek.png",
     "images/Screenshot 2026-11-23 104734.png",
     "images/Screenshot 2026-11-23 154131.png",
     "images/Screenshot 2026-11-23 155439.png",
     "images/Screenshot 2026-11-25 180201.png",
-    ".repocoy/showcase-preview.webp",
     ".repocoy/manifest.json"
   ],
   "coverImageUrl": "https://raw.githubusercontent.com/Odum20/TekLife-repocoy/HEAD/.repocoy/showcase-preview.webp",
@@ -123,17 +118,16 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "0a86790fcbac",
-    "signature": "0a86790fcbac8fcab90482aa681a1924d954c21655e3574d183528a75cc6106c",
-    "verifyPath": "/verify/Odum20/TekLife-repocoy",
+    "fingerprint": "360c369c852f",
+    "signature": "360c369c852fd4f5327cb9ed914d739804be5a09bf7870a103061c5c6827a6c2",
     "display": {
       "showBrand": true,
       "showCommitStats": true,
       "showStack": true
     },
     "stats": {
-      "version": "1.0",
-      "sourceRepoFullName": "Odum20/TekLife",
+      "version": "1.1",
+      "sourceRepoHash": "9ee33eed4a09ab81a9383dbb6aa2237b81ceb50c8277a6c94ac3729e9d0701ad",
       "publicRepoFullName": "Odum20/TekLife-repocoy",
       "primaryLanguage": "React",
       "languages": [
@@ -143,14 +137,18 @@
         "TypeScript",
         "Express",
         "Tailwind CSS",
-        "Python",
-        "Firebase"
+        "Firebase",
+        "Bun"
       ],
-      "commitCount": 14,
-      "lockedSourceFilesCount": 273,
+      "commitCount": 18,
+      "lockedSourceFilesCount": 121,
       "includedFilesCount": 7,
       "includedFilesSha256": "8ec464032b7b78f6562068f8075bd00c067c14932f0981c391df053bedb10d48",
-      "issuedAt": "2026-12-08T15:44:59.087Z"
+      "originCreatedAt": "2026-11-24T21:43:44Z",
+      "issuedAt": "2026-12-24T23:15:56.664Z"
     }
-  }
+  },
+  "schemaVersion": "1.1",
+  "sourceRepoHash": "9ee33eed4a09ab81a9383dbb6aa2237b81ceb50c8277a6c94ac3729e9d0701ad",
+  "lastSyncedAt": "Just now"
 }
